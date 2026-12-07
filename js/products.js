@@ -41,7 +41,7 @@ const PRODUCTS = [
       // CORREGIDO: Barras cambiadas a /
       "images/d33dd98c-32a0-4c30-bfb9-c6d5b3b82e98.jpg"
     ],
-    sizes: ["XL"],
+    sizes: ["L","XL"],
     reviewsCount: 20,
     badge: "",
     inStock: true
@@ -126,7 +126,7 @@ const PRODUCTS = [
     id: 9,
     name: "Campera Deportiva OG Boca Juniors",
     category: "Camperas",
-    price: "199.000",
+    price: "159.000",
     description: "Campera de ajuste clásico y cuello alto, con un estilo clásico inspirado en el fútbol.",
     images: ["images/Campera_Deportiva_OG_Boca_Juniors_Blanco_KH2141_01_laydown.jpg"],
     sizes: [ "L", "XL"],
@@ -252,7 +252,7 @@ const PRODUCTS = [
     price: "249,000",
     description: "Del origen a la gloria, el dorado recorre toda la historia de Boca. Esta camiseta continúa la celebración de los 120 años, siendo fiel a las raíces del club y homenajeando triunfos inolvidables.",
     images: ["images/173727-1200-auto.webp"],
-    sizes: ["L"],
+    sizes: ["L","XL"],
     reviewsCount: 24,
     badge: "",
     inStock: true
