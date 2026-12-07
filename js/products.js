@@ -35,7 +35,7 @@ const PRODUCTS = [
     id: 1,
     name: "Camiseta Manga Corta Boca Juniors adidas Titular 25 26 Hombre",
     category: "Camisetas",
-    price: "199,000",
+    price: "249,000",
     description: "Rinde homenaje a los 120 años de éxitos ininterrumpidos de Boca Juniors. En un tono más oscuro, viene con un escudo conmemorativo del equipo en el pecho. La tecnología AEROREADY ayuda a mantener a los hinchas secos y cómodos, y el rótulo '1905' en la nuca es un recordatorio de cuándo empezó la leyenda.",
     images: [
       // CORREGIDO: Barras cambiadas a /
@@ -61,7 +61,7 @@ const PRODUCTS = [
     inStock: true
   },
   */
-  {
+  /*{
     id: 4,
     name: "Remera Boca Juniors adidas 2026 Hombre",
     category: "Remeras",
@@ -72,7 +72,7 @@ const PRODUCTS = [
     reviewsCount: 15,
     badge: "",
     inStock: true
-  },
+  },*/
   {
     id: 5,
     name: "Remera OG Boca Juniors",
@@ -80,7 +80,7 @@ const PRODUCTS = [
     price: "139,000",
     description: "Remera de ajuste ceñido con diseño inspirado en la herencia futbolera, para un auténtico estilo de fútbol.",
     images: ["images/Remera_OG_Boca_Juniors_Azul_KH2144_01_laydown.avif"],
-    sizes: ["M","L","XL"],
+    sizes: ["M"],
     reviewsCount: 15,
     badge: "",
     inStock: true
@@ -170,7 +170,7 @@ const PRODUCTS = [
     badge: "",
     inStock: true
   },
- {
+ /*{
     id: 13,
     name: "Buzo de Cuello Redondo Boca Juniors Originals",
     category: "Buzos",
@@ -181,7 +181,7 @@ const PRODUCTS = [
     reviewsCount: 24,
     badge: "",
     inStock: true
-  },
+  },*/
   {
     id: 14,
     name: "Short Tiro26 Competition Downtime Boca 26/27",
@@ -194,7 +194,7 @@ const PRODUCTS = [
     badge: "",
     inStock: true
   },
-  {
+  /*{
     id: 15,
     name: "Short de Entrenamiento de Boca Juniors Tiro 25 Competition",
     category: "Shorts",
@@ -205,7 +205,7 @@ const PRODUCTS = [
     reviewsCount: 35,
     badge: "",
     inStock: true
-  },
+  },*/
   
 
   // --- PANTALONES ---
@@ -249,7 +249,7 @@ const PRODUCTS = [
     id: 19,
     name: "Camiseta Alternativa Authentic 25/26 - Match",
     category: "Camisetas",
-    price: "199,000",
+    price: "249,000",
     description: "Del origen a la gloria, el dorado recorre toda la historia de Boca. Esta camiseta continúa la celebración de los 120 años, siendo fiel a las raíces del club y homenajeando triunfos inolvidables.",
     images: ["images/173727-1200-auto.webp"],
     sizes: ["L"],
@@ -410,7 +410,7 @@ const PRODUCTS = [
     id: 32,
     name: "Camiseta Alternativa Boca Juniors 26/27- Authentic Match version",
     category: "Camisetas",
-    price: "239,000",
+    price: "249,000",
     description: "Camiseta de fútbol del Boca Juniors con tejido con tecnología absorbente para ofrecer una sensación de comodidad fresca y seca.",
     images: ["images/rayada.jpg"],
     sizes: ["L","XL","XXL"],
@@ -434,7 +434,7 @@ const PRODUCTS = [
     id: 34,
     name: "Camiseta titular Boca Juniors 26/27 manga larga versión jugador",
     category: "Camisetas",
-    price: "279,990",
+    price: "299,990",
     description: "Símbolo de orgullo y de herencia futbolística, la camiseta titular del Boca Juniors 26/27 es a la vez innovadora e icónica. En homenaje al legado del equipo, combina la tradición con el rendimiento moderno. La tecnología Climacool absorbe el sudor, permitiendo un rendimiento fresco y seco para mayor comodidad y confianza. ",
     images: ["images/WhatsApp Image 2026-11-07 at 13.01.04.jpeg"],
     sizes: ["L","XL"],
@@ -446,10 +446,22 @@ const PRODUCTS = [
     id: 35,
     name: "Camiseta Alternativa Boca Juniors 26/27 Manga Larga Versión Jugador",
     category: "Camisetas",
-    price: "299,000",
+    price: "349,000",
     description: "Camiseta de ajuste ceñido del Boca Juniors en tejido absorbente para una comodidad fresca y seca.",
     images: ["images/Camiseta_Alternativa_Boca_Juniors_26-27_Manga_Larga_Version_Jugador_Blanco_KB6248_01_laydown.avif"],
     sizes: ["M","L","XL"],
+    reviewsCount: 15,
+    badge: "",
+    inStock: true
+  },
+  {
+    id: 36,
+    name: "Camiseta Titular Boca Juniors 25/26 Manga Larga (Versión Jugador)",
+    category: "Camisetas",
+    price: "299,000",
+    description: "Diseñada para alto rendimiento, esta camiseta especial celebra los 120 años de Boca Juniors.",
+    images: ["images/Camiseta_Titular_Boca_Juniors_25-26_Manga_Larga_Version_Jugador_Azul_JN6453_01_laydown.avif"],
+    sizes: ["L","XL"],
     reviewsCount: 15,
     badge: "",
     inStock: true
