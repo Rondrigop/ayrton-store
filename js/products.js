@@ -73,7 +73,7 @@ const PRODUCTS = [
     badge: "",
     inStock: true
   },*/
-  {
+  /*{
     id: 5,
     name: "Remera OG Boca Juniors",
     category: "Remeras",
@@ -84,7 +84,7 @@ const PRODUCTS = [
     reviewsCount: 15,
     badge: "",
     inStock: true
-  },
+  },*/
   {
     id: 6,
     name: "Remera EQT Boca Juniors",
@@ -285,7 +285,7 @@ const PRODUCTS = [
     id: 22,
     name: "Campera De Boca Adidas De Lluvia 25 Amarilla",
     category: "Camperas",
-    price: "179,000",
+    price: "159,000",
     description: "La tecnología avanzada RAIN.RDY canaliza el agua lejos de tu cuerpo para que te mantengas seco y concentrado en cada ejercicio.",
     images: ["images/campera-de-boca-adidas-de-lluvia-tiro-25-amarilla-100020jp1927001-1.jpg"],
     sizes: ["L","XL"],
@@ -339,7 +339,7 @@ const PRODUCTS = [
     price: "69,000",
     description: "Remera gráfica con cuello redondo clásico y detalles del club.",
     images: ["images/Remera_Graphic_Originals_Boca_Juniors_Blanco_KH2157_01_laydown.avif"],
-    sizes: ["L","XL"],
+    sizes: ["M","L","XL"],
     reviewsCount: 15,
     badge: "",
     inStock: true
@@ -437,7 +437,7 @@ const PRODUCTS = [
     price: "299,990",
     description: "Símbolo de orgullo y de herencia futbolística, la camiseta titular del Boca Juniors 26/27 es a la vez innovadora e icónica. En homenaje al legado del equipo, combina la tradición con el rendimiento moderno. La tecnología Climacool absorbe el sudor, permitiendo un rendimiento fresco y seco para mayor comodidad y confianza. ",
     images: ["images/WhatsApp Image 2026-11-07 at 13.01.04.jpeg"],
-    sizes: ["L","XL"],
+    sizes: ["L"],
     reviewsCount: 15,
     badge: "",
     inStock: true
@@ -449,7 +449,7 @@ const PRODUCTS = [
     price: "349,000",
     description: "Camiseta de ajuste ceñido del Boca Juniors en tejido absorbente para una comodidad fresca y seca.",
     images: ["images/Camiseta_Alternativa_Boca_Juniors_26-27_Manga_Larga_Version_Jugador_Blanco_KB6248_01_laydown.avif"],
-    sizes: ["M","L","XL"],
+    sizes: ["M","L","XXL"],
     reviewsCount: 15,
     badge: "",
     inStock: true
