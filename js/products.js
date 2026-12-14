@@ -465,5 +465,17 @@ const PRODUCTS = [
     reviewsCount: 15,
     badge: "",
     inStock: true
+  },
+  {
+    id: 37,
+    name: "Camiseta Alternativa Boca Juniors 25/26 Manga Larga (Versión Jugador)",
+    category: "Camisetas",
+    price: "299,000",
+    description: "Celebrá los 120 años de éxitos de Boca Juniors con esta camiseta de alto rendimiento.",
+    images: ["images/Camiseta_Alternativa_Boca_Juniors_25-26_Manga_Larga_Version_Jugador_Amarillo_JN6458_01_laydown.avif"],
+    sizes: ["L","XL"],
+    reviewsCount: 15,
+    badge: "",
+    inStock: true
   }
 ];
