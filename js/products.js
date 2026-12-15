@@ -35,7 +35,7 @@ const PRODUCTS = [
     id: 1,
     name: "Camiseta Manga Corta Boca Juniors adidas Titular 25 26 Hombre",
     category: "Camisetas",
-    price: "249,000",
+    price: "229,000",
     description: "Rinde homenaje a los 120 años de éxitos ininterrumpidos de Boca Juniors. En un tono más oscuro, viene con un escudo conmemorativo del equipo en el pecho. La tecnología AEROREADY ayuda a mantener a los hinchas secos y cómodos, y el rótulo '1905' en la nuca es un recordatorio de cuándo empezó la leyenda.",
     images: [
       // CORREGIDO: Barras cambiadas a /
@@ -449,7 +449,7 @@ const PRODUCTS = [
     price: "349,000",
     description: "Camiseta de ajuste ceñido del Boca Juniors en tejido absorbente para una comodidad fresca y seca.",
     images: ["images/Camiseta_Alternativa_Boca_Juniors_26-27_Manga_Larga_Version_Jugador_Blanco_KB6248_01_laydown.avif"],
-    sizes: ["M","L","XXL"],
+    sizes: ["XL","XXL"],
     reviewsCount: 15,
     badge: "",
     inStock: true
@@ -470,7 +470,7 @@ const PRODUCTS = [
     id: 37,
     name: "Camiseta Alternativa Boca Juniors 25/26 Manga Larga (Versión Jugador)",
     category: "Camisetas",
-    price: "299,000",
+    price: "249,000",
     description: "Celebrá los 120 años de éxitos de Boca Juniors con esta camiseta de alto rendimiento.",
     images: ["images/Camiseta_Alternativa_Boca_Juniors_25-26_Manga_Larga_Version_Jugador_Amarillo_JN6458_01_laydown.avif"],
     sizes: ["L","XL"],
